@@ -1,9 +1,5 @@
 {
-    "name": "ohmygod-si",
-    "description": "ohmygod.si auto-curates AI and superintelligence news from many sources, clusters same-event coverage, and ranks stories with community votes (OMG / Doom / Hype). This hosted MCP server lets AI a{
-    "name": "ohmygod-si",
-    "description": "ohmygod.si auto-curates AI and superintelligence news from many sources, clusters same-event coverage, and ranks stories with community votes (OMG / Doom / Hype). This hosted MCP server lets AI assistants and agents search that l
-    "description": "ohmygod.si AI news MCP server",
-    "url": "https://ohmygod.si/api/mcp",
-    "type": "http"
-}
+      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+      "name": "io.github.sirhuacode/ohmygod-si",
+      "title": "ohmygod.si",
+      "description": "Ranked AI & superintelligence news signals for agents. Host
