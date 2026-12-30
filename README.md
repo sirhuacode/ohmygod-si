@@ -79,7 +79,16 @@ ohmygod.si —— 每日超级智能 OMG 时刻。
 
 ### 客户端配置示例
 
-同上节配置，将 `ohmygod` 加入客户端的 `mcpServers`，`type` 设为 `streamable-http`，`url` 设为 `https://ohmygod.si/api/mcp`。
+```json
+{
+  "mcpServers": {
+    "ohmygod": {
+      "type": "streamable-http",
+      "url": "https://ohmygod.si/api/mcp"
+    }
+  }
+}
+```
 
 ### 示例提问
 
