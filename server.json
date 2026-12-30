@@ -1,5 +1,14 @@
 {
-      "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
-      "name": "io.github.sirhuacode/ohmygod-si",
-      "title": "ohmygod.si",
-      "description": "Ranked AI & superintelligence news signals for agents. Host
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.sirhuacode/ohmygod-si",
+  "title": "ohmygod.si",
+  "description": "Ranked AI & superintelligence news signals for agents. Hosted MCP server with top signals, story search, story briefs, and overhyped-signal detection. No API key required.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ohmygod.si",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ohmygod.si/api/mcp"
+    }
+  ]
+}
